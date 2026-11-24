@@ -1,0 +1,8 @@
+# Reproducible compilation outputs
+.build/
+build/
+*.exe
+*.o
+*.obj
+*.i
+*.s

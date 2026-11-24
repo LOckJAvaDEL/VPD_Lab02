@@ -1,0 +1,6 @@
+{
+    "terminal.integrated.defaultProfile.windows": "Git Bash",
+    "terminal.integrated.env.windows": {
+        "PATH": "${workspaceFolder}/../../work/tools/gcc/mingw64/bin;${env:PATH}"
+    }
+}
