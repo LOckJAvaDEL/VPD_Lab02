@@ -1,0 +1,62 @@
+[
+  {
+    "standard": "c90",
+    "version": "__STDC_VERSION__ is not defined"
+  },
+  {
+    "standard": "c99",
+    "version": "__STDC_VERSION__ = 199901"
+  },
+  {
+    "standard": "c11",
+    "version": "__STDC_VERSION__ = 201112"
+  },
+  {
+    "standard": "c17",
+    "version": "__STDC_VERSION__ = 201710"
+  },
+  {
+    "standard": "c23",
+    "version": "__STDC_VERSION__ = 202311"
+  },
+  {
+    "probe": "c99_probe",
+    "standard": "c90",
+    "strict_build_succeeded": false
+  },
+  {
+    "probe": "c99_probe",
+    "standard": "c99",
+    "strict_build_succeeded": true
+  },
+  {
+    "probe": "assert_probe",
+    "standard": "c99",
+    "strict_build_succeeded": false
+  },
+  {
+    "probe": "assert_probe",
+    "standard": "c11",
+    "strict_build_succeeded": true
+  },
+  {
+    "probe": "binary_probe",
+    "standard": "c17",
+    "strict_build_succeeded": false
+  },
+  {
+    "probe": "binary_probe",
+    "standard": "c23",
+    "strict_build_succeeded": true
+  },
+  {
+    "probe": "auto_probe",
+    "standard": "c17",
+    "strict_build_succeeded": false
+  },
+  {
+    "probe": "auto_probe",
+    "standard": "c23",
+    "strict_build_succeeded": true
+  }
+]

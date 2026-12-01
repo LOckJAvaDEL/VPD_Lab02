@@ -1,0 +1,8 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe -std=c17 -Wall -Wextra -Wpedantic -pedantic-errors experiments/void_main.c -o .build/void_main.exe
+exit=1 elapsed=0.070127s
+--- stdout ---
+
+--- stderr ---
+experiments/void_main.c:1:6: error: return type of 'main' is not 'int' [-Wmain]
+    1 | void main(void) { /* Nonstandard entry point in a hosted C implementation. */
+      |      ^~~~

@@ -1,0 +1,12 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe -std=c17 -Wall -Wextra -Wpedantic -O0 experiments/macro_side_effect.c -o .build/macro_side_effect-O0.exe
+exit=0 elapsed=0.253591s
+--- stdout ---
+
+--- stderr ---
+experiments/macro_side_effect.c: In function 'main':
+experiments/macro_side_effect.c:6:31: warning: operation on 'i' may be undefined [-Wsequence-point]
+    6 |     int result = GOOD_SQUARE(i++); /* Still UB despite the parentheses. */
+      |                               ^
+experiments/macro_side_effect.c:2:32: note: in definition of macro 'GOOD_SQUARE'
+    2 | #define GOOD_SQUARE(x) ((x) * (x))
+      |                                ^

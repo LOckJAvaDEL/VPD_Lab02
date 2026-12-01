@@ -1,0 +1,15 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe -std=c17 -Wall -Wextra -Wpedantic experiments/keyword.c -o .build/keyword.exe
+exit=1 elapsed=0.070409s
+--- stdout ---
+
+--- stderr ---
+experiments/keyword.c: In function 'main':
+experiments/keyword.c:2:9: error: expected identifier or '(' before 'switch'
+    2 |     int switch = 304; /* Must be rejected: switch is a keyword. */
+      |         ^~~~~~
+experiments/keyword.c:3:9: error: two or more data types in declaration specifiers
+    3 |     int int = 10;     /* Must be rejected: int is also a keyword. */
+      |         ^~~
+experiments/keyword.c:3:13: error: expected identifier or '(' before '=' token
+    3 |     int int = 10;     /* Must be rejected: int is also a keyword. */
+      |             ^

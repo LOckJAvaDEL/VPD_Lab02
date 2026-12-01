@@ -1,0 +1,13 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\mingw32-make.exe all demos
+exit=0 elapsed=2.787339s
+--- stdout ---
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -std=c17 -Wall -Wextra -Wpedantic -g types.c -o .build/types.exe
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -std=c17 -Wall -Wextra -Wpedantic -g arrays.c -o .build/arrays.exe
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -std=c17 -Wall -Wextra -Wpedantic -g ascii_arrays.c -o .build/ascii_arrays.exe
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -std=c17 -Wall -Wextra -Wpedantic -g io_demo.c -o .build/io_demo.exe
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -std=c17 -Wall -Wextra -Wpedantic -g operators.c -o .build/operators.exe
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -std=c17 -Wall -Wextra -Wpedantic -g macros.c -o .build/macros.exe
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -std=c17 -Wall -Wextra -Wpedantic -g foreach.c -o .build/foreach_c.exe
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/g++.exe" -std=c++17 -Wall -Wextra -Wpedantic foreach.cpp -o .build/foreach_cpp.exe
+
+--- stderr ---

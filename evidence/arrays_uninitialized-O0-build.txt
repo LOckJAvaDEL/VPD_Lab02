@@ -1,0 +1,24 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe -std=c17 -Wall -Wextra -Wpedantic -O0 experiments/arrays_uninitialized.c -o .build/arrays_uninitialized-O0.exe
+exit=0 elapsed=0.253041s
+--- stdout ---
+
+--- stderr ---
+experiments/arrays_uninitialized.c: In function 'main':
+experiments/arrays_uninitialized.c:10:35: warning: 'chars' may be used uninitialized [-Wmaybe-uninitialized]
+   10 |         printf("%3d%c", (int)chars[i], (i + 1) % 10 == 0 || i == 303 ? '\n' : ' ');
+      |                              ~~~~~^~~
+experiments/arrays_uninitialized.c:5:10: note: 'chars' declared here
+    5 |     char chars[304];
+      |          ^~~~~
+experiments/arrays_uninitialized.c:12:39: warning: 'integers' may be used uninitialized [-Wmaybe-uninitialized]
+   12 |     for (size_t i = 0; i < 25; ++i) { printf("int[%zu]=%d\n", i, integers[i]); }
+      |                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+experiments/arrays_uninitialized.c:6:9: note: 'integers' declared here
+    6 |     int integers[25];
+      |         ^~~~~~~~
+experiments/arrays_uninitialized.c:13:39: warning: 'reals' may be used uninitialized [-Wmaybe-uninitialized]
+   13 |     for (size_t i = 0; i < 25; ++i) { printf("double[%zu]=%g\n", i, reals[i]); }
+      |                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+experiments/arrays_uninitialized.c:7:12: note: 'reals' declared here
+    7 |     double reals[25];
+      |            ^~~~~

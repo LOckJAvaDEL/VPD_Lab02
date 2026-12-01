@@ -1,3 +1,6 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\outputs\VPD_Lab02\.build\types.exe
+exit=0 elapsed=0.958435s
+--- stdout ---
 === Type sizes (bytes) ===
 sizeof(char)               = 1
 sizeof(signed char)        = 1
@@ -66,3 +69,5 @@ uint64_t stops at 2^64 - 1 = 18446744073709551615
 1 MiB = 1024 KiB = 1048576 bytes
 1 GiB = 1024 MiB = 1073741824 bytes
 Decimal units: 1 kB = 1000 bytes, 1 MB = 1000000 bytes
+
+--- stderr ---

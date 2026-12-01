@@ -1,0 +1,7 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\outputs\VPD_Lab02\.build\wrong_string.exe 2
+exit=0 elapsed=0.013931s
+--- stdout ---
+WRONG %s ARGUMENT TYPE: undefined behavior; not a valid C string.
+M
+
+--- stderr ---

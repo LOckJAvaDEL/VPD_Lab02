@@ -1,0 +1,16 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\outputs\VPD_Lab02\.build\io_demo.exe
+stdin: b'-10 20 3.5\n'
+exit=0 elapsed=0.744496s
+--- stdout ---
+304: dec=304 oct=460 hex=130
+local address=0000004432FFF67C
+AAA	BBB
+firstSECOND
+one <- string output stopped at NUL
+quote: "C" and slash: \
+vertical:END
+single quote: ' bell:END
+Enter int, unsigned int, double (example: -10 20 3.5):
+Read: int=-10 unsigned=20 double=3.500
+
+--- stderr ---

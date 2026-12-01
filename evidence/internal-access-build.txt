@@ -1,0 +1,7 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe -std=c17 -Wall -Wextra -Wpedantic experiments/internal_access.c device.c -o .build/internal_access.exe
+exit=1 elapsed=0.367550s
+--- stdout ---
+
+--- stderr ---
+C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: C:\Users\Daniil\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{054c0c01-d67b-47d3-9b1f-d5d980718501}\Temp\ccgdaMPy.o:internal_access.c:(.rdata$.refptr.internal[.refptr.internal]+0x0): undefined reference to `internal'
+collect2.exe: error: ld returned 1 exit status

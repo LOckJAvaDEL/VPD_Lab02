@@ -1,0 +1,56 @@
+[
+  {
+    "optimization": "O0",
+    "repeat": 1,
+    "wall": 13.0,
+    "clock": 12.308,
+    "highres": 12.308139,
+    "checksum": "4767302560634328047",
+    "bytes": 86957
+  },
+  {
+    "optimization": "O0",
+    "repeat": 2,
+    "wall": 12.0,
+    "clock": 12.155,
+    "highres": 12.154641,
+    "checksum": "4767302560634328047",
+    "bytes": 86957
+  },
+  {
+    "optimization": "O0",
+    "repeat": 3,
+    "wall": 12.0,
+    "clock": 12.222,
+    "highres": 12.222306,
+    "checksum": "4767302560634328047",
+    "bytes": 86957
+  },
+  {
+    "optimization": "O2",
+    "repeat": 1,
+    "wall": 11.0,
+    "clock": 11.141,
+    "highres": 11.141288,
+    "checksum": "4767302560634328047",
+    "bytes": 98056
+  },
+  {
+    "optimization": "O2",
+    "repeat": 2,
+    "wall": 11.0,
+    "clock": 10.999,
+    "highres": 10.999296,
+    "checksum": "4767302560634328047",
+    "bytes": 98056
+  },
+  {
+    "optimization": "O2",
+    "repeat": 3,
+    "wall": 11.0,
+    "clock": 11.038,
+    "highres": 11.038238,
+    "checksum": "4767302560634328047",
+    "bytes": 98056
+  }
+]

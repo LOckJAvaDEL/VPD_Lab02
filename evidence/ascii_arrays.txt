@@ -1,0 +1,15 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\outputs\VPD_Lab02\.build\ascii_arrays.exe
+exit=0 elapsed=0.840780s
+--- stdout ---
+MAI304
+MAI304
+MAI304
+MAI304
+with terminator: char=7 short=14 int=28 ull=56
+six data elements only: char=6 short=12 int=24 ull=48
+char array as %s: MAI304
+Other element types are not C strings; see separate unsafe experiment.
+first=000000A5879FF6D0 whole=000000A5879FF6D0; next-element=000000A5879FF6D4 next-array=000000A5879FF6EC
+object bytes of first int: 4D 00 00 00
+
+--- stderr ---

@@ -1,0 +1,88 @@
+             
+             
+       
+       
+#pragma pack(push,_CRT_PACKING)
+  typedef __builtin_va_list __gnuc_va_list;
+  typedef __gnuc_va_list va_list;
+#pragma pack(pop)
+void __attribute__((__cdecl__)) __debugbreak(void);
+extern __inline__ __attribute__((__always_inline__,__gnu_inline__)) void __attribute__((__cdecl__)) __debugbreak(void)
+{
+  __asm__ __volatile__("int {$}3":);
+}
+void __attribute__((__cdecl__)) __attribute__ ((__noreturn__)) __fastfail(unsigned int _Code);
+extern __inline__ __attribute__((__always_inline__,__gnu_inline__)) void __attribute__((__cdecl__)) __attribute__ ((__noreturn__)) __fastfail(unsigned int _Code)
+{
+  __asm__ __volatile__("int {$}0x29"::"c"(_Code));
+  __builtin_unreachable();
+}
+const char *__mingw_get_crt_info (void);
+#pragma pack(push,_CRT_PACKING)
+__extension__ typedef unsigned long long size_t;
+__extension__ typedef long long ssize_t;
+typedef size_t rsize_t;
+__extension__ typedef long long intptr_t;
+__extension__ typedef unsigned long long uintptr_t;
+__extension__ typedef long long ptrdiff_t;
+typedef unsigned short wchar_t;
+typedef unsigned short wint_t;
+typedef unsigned short wctype_t;
+typedef int errno_t;
+typedef long __time32_t;
+__extension__ typedef long long __time64_t;
+typedef __time64_t time_t;
+__attribute__ ((__dllimport__)) void __attribute__((__cdecl__)) _invalid_parameter_noinfo(void);
+__attribute__ ((__dllimport__)) __attribute
+...
+int main(int argc, char *argv[]) {
+    uint64_t iterations = 56800000ULL;
+    if (argc == 3 && strcmp(argv[1], "--iterations") == 0) {
+        char *end = ((void *)0);
+        (*_errno()) = 0;
+        unsigned long long parsed = strtoull(argv[2], &end, 10);
+        if ((*_errno()) || argv[2][0] == '-' || end == argv[2] || *end != '\0' ||
+            parsed < 100000 || parsed > 1000000000ULL) {
+            fprintf((__acrt_iob_func(2)), "Iterations must be an integer from 100000 to 1000000000\n");
+            return 1;
+        }
+        iterations = (uint64_t)parsed;
+    } else if (argc != 1) {
+        fprintf((__acrt_iob_func(2)), "Usage: %s [--iterations COUNT]\n", argv[0]);
+        return 1;
+    }
+    unsigned completed = 0;
+    puts("VPD Lab02 | Korzhov Daniil Kirillovich | group 103 | number 10");
+    types_demo();
+    completed |= FLAG_TYPES;
+    arrays_demo();
+    completed |= FLAG_ARRAYS;
+    bits_demo();
+    completed |= FLAG_BITS;
+    auto int local_value = 304;
+    register int historical_hint = 10;
+    printf("auto int=%d register int=%d\n", local_value, historical_hint);
+    enum LabStage stage = STAGE_FOR;
+    uint64_t checksums[3] = {0};
+    uint64_t step = iterations / 100;
+    printf("\nWorkload: %" "llu" " values per stage; no sleep\n", iterations);
+    LabTimer timer;
+    timer_start(&timer);
+    while (stage != STAGE_DONE) {
+        uint64_t state = 3040ULL;
+        uint64_t i = 0;
+        switch (stage) {
+            case STAGE_FOR:
+                print_progress("for", 0, iterations);
+                for (i = 0; i < iterations; ++i) {
+                    state = device_process(state, i);
+                    update_progress("for", i + 1, iterations, step);
+                }
+                checksums[0] = state;
+                completed |= FLAG_FOR;
+                stage = STAGE_WHILE;
+                break;
+            case STAGE_WHILE:
+                print_progress("while", 0, iterations);
+                while (i < iterations) {
+              

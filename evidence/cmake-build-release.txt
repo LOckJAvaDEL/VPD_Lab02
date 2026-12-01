@@ -1,0 +1,12 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\cmake.exe --build build/release
+exit=0 elapsed=3.091634s
+--- stdout ---
+[ 16%] Building C object CMakeFiles/vpd_lab2.dir/main.c.obj
+[ 33%] Building C object CMakeFiles/vpd_lab2.dir/device.c.obj
+[ 50%] Building C object CMakeFiles/vpd_lab2.dir/timer.c.obj
+[ 66%] Building C object CMakeFiles/vpd_lab2.dir/types.c.obj
+[ 83%] Building C object CMakeFiles/vpd_lab2.dir/arrays.c.obj
+[100%] Linking C executable vpd_lab2.exe
+[100%] Built target vpd_lab2
+
+--- stderr ---

@@ -1,0 +1,8 @@
+{
+  "pilot_count": 50000000,
+  "pilot_seconds": {
+    "O0": 10.31253,
+    "O2": 9.345912
+  },
+  "iterations": 56800000
+}

@@ -1,0 +1,5 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe standard_probe.c -o .build/probe-default.exe
+exit=0 elapsed=0.238609s
+--- stdout ---
+
+--- stderr ---

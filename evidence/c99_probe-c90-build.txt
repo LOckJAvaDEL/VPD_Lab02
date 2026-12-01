@@ -1,0 +1,14 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe -std=c90 -Wall -Wextra -Wpedantic -pedantic-errors experiments/c99_probe.c -o .build/c99_probe-c90.exe
+exit=1 elapsed=0.087048s
+--- stdout ---
+
+--- stderr ---
+experiments/c99_probe.c: In function 'main':
+experiments/c99_probe.c:3:5: error: C++ style comments are not allowed in ISO C90
+    3 |     // Both this comment and the loop declaration arrived in C99.
+      |     ^
+experiments/c99_probe.c:3:5: note: (this will be reported only once per input file)
+experiments/c99_probe.c:4:5: error: 'for' loop initial declarations are only allowed in C99 or C11 mode
+    4 |     for (int i = 0; i < 2; ++i) { printf("%d\n", i); }
+      |     ^~~
+experiments/c99_probe.c:4:5: note: use option '-std=c99', '-std=gnu99', '-std=c11' or '-std=gnu11' to compile your code

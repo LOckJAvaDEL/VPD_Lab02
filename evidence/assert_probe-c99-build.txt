@@ -1,0 +1,8 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe -std=c99 -Wall -Wextra -Wpedantic -pedantic-errors experiments/assert_probe.c -o .build/assert_probe-c99.exe
+exit=1 elapsed=0.089414s
+--- stdout ---
+
+--- stderr ---
+experiments/assert_probe.c:2:1: error: ISO C99 does not support '_Static_assert' [-Wpedantic]
+    2 | _Static_assert(sizeof(char) == 1, "C byte has size one");
+      | ^~~~~~~~~~~~~~

@@ -1,0 +1,5 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\mingw32-make.exe all
+exit=0 elapsed=0.167293s
+--- stdout ---
+
+--- stderr ---

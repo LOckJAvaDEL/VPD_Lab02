@@ -1,0 +1,6 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\outputs\VPD_Lab02\.build\clock-probe.exe
+exit=0 elapsed=0.942385s
+--- stdout ---
+during 400ms idle: clock=0.414000 user_CPU=0.000000 CLOCKS_PER_SEC=1000
+
+--- stderr ---

@@ -1,0 +1,6 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\outputs\VPD_Lab02\.build\probe-default.exe
+exit=0 elapsed=0.434395s
+--- stdout ---
+__STDC_VERSION__ = 202311
+
+--- stderr ---

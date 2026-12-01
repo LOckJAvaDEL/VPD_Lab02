@@ -1,0 +1,84 @@
+# 0 "main.c"
+# 0 "<built-in>"
+# 0 "<command-line>"
+# 1 "main.c"
+# 1 "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/x86_64-w64-mingw32/include/errno.h" 1 3
+# 9 "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/x86_64-w64-mingw32/include/errno.h" 3
+# 1 "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/x86_64-w64-mingw32/include/crtdefs.h" 1 3
+# 10 "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/x86_64-w64-mingw32/include/crtdefs.h" 3
+# 1 "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/x86_64-w64-mingw32/include/corecrt.h" 1 3
+# 10 "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/x86_64-w64-mingw32/include/corecrt.h" 3
+# 1 "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/x86_64-w64-mingw32/include/_mingw.h" 1 3
+# 10 "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/x86_64-w64-mingw32/include/_mingw.h" 3
+# 1 "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h" 1 3
+# 108 "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h" 3
+             
+# 117 "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h" 3
+             
+#
+...
+int main(int argc, char *argv[]) {
+    uint64_t iterations = 56800000ULL;
+    if (argc == 3 && strcmp(argv[1], "--iterations") == 0) {
+        char *end = 
+# 34 "main.c" 3
+                   ((void *)0)
+# 34 "main.c"
+                       ;
+        
+# 35 "main.c" 3
+       (*_errno()) 
+# 35 "main.c"
+             = 0;
+        unsigned long long parsed = strtoull(argv[2], &end, 10);
+        if (
+# 37 "main.c" 3
+           (*_errno()) 
+# 37 "main.c"
+                 || argv[2][0] == '-' || end == argv[2] || *end != '\0' ||
+            parsed < 100000 || parsed > 1000000000ULL) {
+            fprintf(
+# 39 "main.c" 3
+                   (__acrt_iob_func(2))
+# 39 "main.c"
+                         , "Iterations must be an integer from 100000 to 1000000000\n");
+            return 1;
+        }
+        iterations = (uint64_t)parsed;
+    } else if (argc != 1) {
+        fprintf(
+# 44 "main.c" 3
+               (__acrt_iob_func(2))
+# 44 "main.c"
+                     , "Usage: %s [--iterations COUNT]\n", argv[0]);
+        return 1;
+    }
+    unsigned completed = 0;
+    puts("VPD Lab02 | Korzhov Daniil Kirillovich | group 103 | number 10");
+    types_demo();
+    completed |= FLAG_TYPES;
+    arrays_demo();
+    completed |= FLAG_ARRAYS;
+    bits_demo();
+    completed |= FLAG_BITS;
+    auto int local_value = 304;
+    register int historical_hint = 10;
+    printf("auto int=%d register int=%d\n", local_value, historical_hint);
+
+    enum LabStage stage = STAGE_FOR;
+    uint64_t checksums[3] = {0};
+    uint64_t step = iterations / 100;
+    printf("\nWorkload: %" 
+# 62 "main.c" 3
+                          "llu" 
+# 62 "main.c"
+                                 " values per stage; no sleep\n", iterations);
+    LabTimer timer;
+    timer_start(&timer);
+    while (stage != STAGE_DONE) {
+        uint64_t state = 3040ULL;
+        uint64_t i = 0;
+        switch (stage) {
+            case STAGE_FOR:
+                print_progress("for", 0, iterations);
+                for (i = 0; i < iterations; ++i)

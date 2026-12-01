@@ -1,0 +1,5 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe .build/manual/main.o .build/manual/device.o .build/manual/timer.o .build/manual/types.o .build/manual/arrays.o -o .build/manual/vpd_lab2.exe
+exit=0 elapsed=0.153869s
+--- stdout ---
+
+--- stderr ---

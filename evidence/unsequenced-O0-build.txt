@@ -1,0 +1,9 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe -std=c17 -Wall -Wextra -Wpedantic -O0 experiments/unsequenced.c -o .build/unsequenced-O0.exe
+exit=0 elapsed=0.258620s
+--- stdout ---
+
+--- stderr ---
+experiments/unsequenced.c: In function 'main':
+experiments/unsequenced.c:5:19: warning: operation on 'b' may be undefined [-Wsequence-point]
+    5 |     int a = b++ + ++b; /* Deliberate undefined behavior: no correct numeric answer. */
+      |                   ^~~

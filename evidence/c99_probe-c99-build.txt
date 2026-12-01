@@ -1,0 +1,5 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe -std=c99 -Wall -Wextra -Wpedantic -pedantic-errors experiments/c99_probe.c -o .build/c99_probe-c99.exe
+exit=0 elapsed=0.235239s
+--- stdout ---
+
+--- stderr ---

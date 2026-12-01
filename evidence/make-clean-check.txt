@@ -1,0 +1,7 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\mingw32-make.exe clean
+exit=0 elapsed=0.193763s
+--- stdout ---
+"C:/Users/Daniil/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe" tools/clean.py
+Removed .build; sources and evidence preserved.
+
+--- stderr ---

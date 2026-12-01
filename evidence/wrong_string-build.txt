@@ -1,0 +1,27 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe -std=c17 -Wall -Wextra -Wpedantic experiments/wrong_string.c -o .build/wrong_string.exe
+exit=0 elapsed=0.272003s
+--- stdout ---
+
+--- stderr ---
+experiments/wrong_string.c: In function 'main':
+experiments/wrong_string.c:12:26: warning: format '%s' expects argument of type 'char *', but argument 2 has type 'short int *' [-Wformat=]
+   12 |         case 0: printf("%s\n", b); break;
+      |                         ~^     ~
+      |                          |     |
+      |                          |     short int *
+      |                          char *
+      |                         %ls
+experiments/wrong_string.c:13:26: warning: format '%s' expects argument of type 'char *', but argument 2 has type 'int *' [-Wformat=]
+   13 |         case 1: printf("%s\n", c); break;
+      |                         ~^     ~
+      |                          |     |
+      |                          |     int *
+      |                          char *
+      |                         %n
+experiments/wrong_string.c:14:26: warning: format '%s' expects argument of type 'char *', but argument 2 has type 'long long unsigned int *' [-Wformat=]
+   14 |         case 2: printf("%s\n", d); break;
+      |                         ~^     ~
+      |                          |     |
+      |                          |     long long unsigned int *
+      |                          char *
+      |                         %lln

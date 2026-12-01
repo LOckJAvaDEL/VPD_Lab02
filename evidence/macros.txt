@@ -1,0 +1,12 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\outputs\VPD_Lab02\.build\macros.exe
+exit=0 elapsed=0.507144s
+--- stdout ---
+macro=304 const object=304
+BAD_SQUARE(2 + 3)=11
+GOOD_SQUARE(2 + 3)=25
+STRINGIFY: 304 * 10
+CONCAT produced student_number=10
+function square(i++): result=9 i=4
+GOOD_SQUARE(i++) expands to two unsequenced increments: UB; isolated separately.
+
+--- stderr ---

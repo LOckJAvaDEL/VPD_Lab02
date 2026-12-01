@@ -1,0 +1,17 @@
+{
+  "mandatory_results": 19,
+  "verification_records": 113,
+  "full_timing_runs": 6,
+  "all_durations_in_8_15_seconds": true,
+  "all_checksum_equal": true,
+  "build_routes": [
+    "manual",
+    "Make",
+    "CMake Debug",
+    "CMake Release"
+  ],
+  "pdf_pages": 12,
+  "lab01_evidence": "preserved actual successful student session",
+  "service_limitation": "Bash cannot be launched here; Lab01 log retained from student terminal",
+  "program_artifacts_excluded_from_git": true
+}

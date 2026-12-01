@@ -1,0 +1,45 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\mingw32-make.exe -C lab01 -n run-all
+exit=0 elapsed=0.035717s
+--- stdout ---
+mingw32-make: Entering directory 'C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/outputs/VPD_Lab02/lab01'
+mkdir -p .build/java
+printf '\n===== C =====\n'
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -Wall -Wextra -pedantic c/main.c -o .build/c.exe
+./.build/c.exe
+printf '\n===== C++ =====\n'
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/g++.exe" -Wall -Wextra -pedantic cpp/main.cpp -o .build/cpp.exe
+./.build/cpp.exe
+printf '\n===== Python =====\n'
+"C:/Users/Daniil/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe" python/main.py
+printf '\n===== JavaScript =====\n'
+"C:/Users/Daniil/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe" javascript/main.js
+printf '\n===== TypeScript =====\n'
+"C:/Users/Daniil/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe" "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/typescript/package/bin/tsc" -p typescript/tsconfig.json
+"C:/Users/Daniil/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe" .build/typescript/main.js
+printf '\n===== Java =====\n'
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/jdk/jdk-25.0.5+8/bin/javac.exe" -encoding UTF-8 -d .build/java java/Main.java
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/jdk/jdk-25.0.5+8/bin/java.exe" -Dstdout.encoding=UTF-8 -cp .build/java Main
+printf '\n===== C# =====\n'
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/dotnet/dotnet.exe" build csharp/Lab.csproj --ignore-failed-sources -p:NuGetAudit=false
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/dotnet/dotnet.exe" csharp/bin/Debug/net10.0/Lab.dll
+printf '\n===== F# =====\n'
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/dotnet/dotnet.exe" build fsharp/Lab.fsproj --ignore-failed-sources -p:NuGetAudit=false
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/dotnet/dotnet.exe" fsharp/bin/Debug/net10.0/Lab.dll
+printf '\n===== Go =====\n'
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/go/go/bin/go.exe" build -o .build/go.exe go/main.go
+./.build/go.exe
+printf '\n===== Rust =====\n'
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/rust/bin/rustc.exe" rust/main.rs -C "linker=C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -o .build/rust.exe
+./.build/rust.exe
+printf '\n===== Bash =====\n'
+"C:/Program Files/Git/bin/bash.exe" bash/main.sh
+printf '\n===== Prolog =====\n'
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/swipl/bin/swipl.exe" -q -s prolog/main.pl -g main -t halt
+printf '\n===== Assembler =====\n'
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/as.exe" asm/assembler.s -o .build/assembler.o
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" .build/assembler.o -o .build/assembler.exe
+./.build/assembler.exe
+printf '\nAll 13 language targets completed successfully.\n'
+mingw32-make: Leaving directory 'C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/outputs/VPD_Lab02/lab01'
+
+--- stderr ---

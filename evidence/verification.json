@@ -1,0 +1,680 @@
+[
+  {
+    "label": "make-all-initial",
+    "exit": 0,
+    "seconds": 10.983472399995662,
+    "expected": 0
+  },
+  {
+    "label": "make-all-initial",
+    "exit": 0,
+    "seconds": 2.787338800029829,
+    "expected": 0
+  },
+  {
+    "label": "types",
+    "exit": 0,
+    "seconds": 0.9584350000368431,
+    "expected": 0
+  },
+  {
+    "label": "arrays",
+    "exit": 0,
+    "seconds": 0.6705299000022933,
+    "expected": 0
+  },
+  {
+    "label": "ascii_arrays",
+    "exit": 0,
+    "seconds": 0.8407803999725729,
+    "expected": 0
+  },
+  {
+    "label": "operators",
+    "exit": 0,
+    "seconds": 9.810078000067733,
+    "expected": 0
+  },
+  {
+    "label": "foreach_c",
+    "exit": 0,
+    "seconds": 0.7226053000194952,
+    "expected": 0
+  },
+  {
+    "label": "foreach_cpp",
+    "exit": 0,
+    "seconds": 0.9895989999640733,
+    "expected": 0
+  },
+  {
+    "label": "io-valid",
+    "exit": 0,
+    "seconds": 0.7444959999993443,
+    "expected": 0
+  },
+  {
+    "label": "io-invalid-int",
+    "exit": 1,
+    "seconds": 0.011586399981752038,
+    "expected": 1
+  },
+  {
+    "label": "io-invalid-unsigned",
+    "exit": 1,
+    "seconds": 0.011700900038704276,
+    "expected": 1
+  },
+  {
+    "label": "io-invalid-double",
+    "exit": 1,
+    "seconds": 0.010946700000204146,
+    "expected": 1
+  },
+  {
+    "label": "macros-build",
+    "exit": 0,
+    "seconds": 0.23043649992905557,
+    "expected": 0
+  },
+  {
+    "label": "macros",
+    "exit": 0,
+    "seconds": 0.5071439000312239,
+    "expected": 0
+  },
+  {
+    "label": "macros-debug-build",
+    "exit": 0,
+    "seconds": 0.2417909000068903,
+    "expected": 0
+  },
+  {
+    "label": "macros-debug",
+    "exit": 0,
+    "seconds": 0.7801966000115499,
+    "expected": 0
+  },
+  {
+    "label": "clock-probe-build",
+    "exit": 0,
+    "seconds": 0.9557190999621525,
+    "expected": 0
+  },
+  {
+    "label": "clock-probe",
+    "exit": 0,
+    "seconds": 0.9423847000580281,
+    "expected": 0
+  },
+  {
+    "label": "arrays_uninitialized-O0-build",
+    "exit": 0,
+    "seconds": 0.2530407999875024,
+    "expected": 0
+  },
+  {
+    "label": "arrays_uninitialized-O0",
+    "exit": 0,
+    "seconds": 8.728845000034198,
+    "expected": null
+  },
+  {
+    "label": "unsequenced-O0-build",
+    "exit": 0,
+    "seconds": 0.258619699976407,
+    "expected": 0
+  },
+  {
+    "label": "unsequenced-O0",
+    "exit": 0,
+    "seconds": 0.667018000036478,
+    "expected": null
+  },
+  {
+    "label": "macro_side_effect-O0-build",
+    "exit": 0,
+    "seconds": 0.25359099998604506,
+    "expected": 0
+  },
+  {
+    "label": "macro_side_effect-O0",
+    "exit": 0,
+    "seconds": 0.7347115000011399,
+    "expected": null
+  },
+  {
+    "label": "arrays_uninitialized-O2-build",
+    "exit": 0,
+    "seconds": 0.24600539996754378,
+    "expected": 0
+  },
+  {
+    "label": "arrays_uninitialized-O2",
+    "exit": 0,
+    "seconds": 3.278829099959694,
+    "expected": null
+  },
+  {
+    "label": "unsequenced-O2-build",
+    "exit": 0,
+    "seconds": 0.243578499997966,
+    "expected": 0
+  },
+  {
+    "label": "unsequenced-O2",
+    "exit": 0,
+    "seconds": 7.9077216000296175,
+    "expected": null
+  },
+  {
+    "label": "macro_side_effect-O2-build",
+    "exit": 0,
+    "seconds": 0.24528109992388636,
+    "expected": 0
+  },
+  {
+    "label": "macro_side_effect-O2",
+    "exit": 0,
+    "seconds": 0.7110265999799594,
+    "expected": null
+  },
+  {
+    "label": "wrong_string-build",
+    "exit": 0,
+    "seconds": 0.27200349990744144,
+    "expected": 0
+  },
+  {
+    "label": "wrong-string-0",
+    "exit": 0,
+    "seconds": 0.5116198000032455,
+    "expected": null
+  },
+  {
+    "label": "wrong-string-1",
+    "exit": 0,
+    "seconds": 0.013443800038658082,
+    "expected": null
+  },
+  {
+    "label": "wrong-string-2",
+    "exit": 0,
+    "seconds": 0.013930900022387505,
+    "expected": null
+  },
+  {
+    "label": "keyword-build",
+    "exit": 1,
+    "seconds": 0.07040939992293715,
+    "expected": "failure"
+  },
+  {
+    "label": "void_main-build",
+    "exit": 1,
+    "seconds": 0.07012739998754114,
+    "expected": "failure"
+  },
+  {
+    "label": "internal-access-build",
+    "exit": 1,
+    "seconds": 0.36755020008422434,
+    "expected": "failure"
+  },
+  {
+    "label": "standard-c90-build",
+    "exit": 0,
+    "seconds": 0.2264805999584496,
+    "expected": 0
+  },
+  {
+    "label": "standard-c90",
+    "exit": 0,
+    "seconds": 0.4056025000754744,
+    "expected": 0
+  },
+  {
+    "label": "standard-c99-build",
+    "exit": 0,
+    "seconds": 0.26333809993229806,
+    "expected": 0
+  },
+  {
+    "label": "standard-c99",
+    "exit": 0,
+    "seconds": 0.47849230002611876,
+    "expected": 0
+  },
+  {
+    "label": "standard-c11-build",
+    "exit": 0,
+    "seconds": 0.23893609992228448,
+    "expected": 0
+  },
+  {
+    "label": "standard-c11",
+    "exit": 0,
+    "seconds": 0.6463311999104917,
+    "expected": 0
+  },
+  {
+    "label": "standard-c17-build",
+    "exit": 0,
+    "seconds": 0.2389160000020638,
+    "expected": 0
+  },
+  {
+    "label": "standard-c17",
+    "exit": 0,
+    "seconds": 0.4054633000632748,
+    "expected": 0
+  },
+  {
+    "label": "standard-c23-build",
+    "exit": 0,
+    "seconds": 0.24284860002808273,
+    "expected": 0
+  },
+  {
+    "label": "standard-c23",
+    "exit": 0,
+    "seconds": 0.5196436999831349,
+    "expected": 0
+  },
+  {
+    "label": "standard-default-build",
+    "exit": 0,
+    "seconds": 0.23860939999576658,
+    "expected": 0
+  },
+  {
+    "label": "standard-default",
+    "exit": 0,
+    "seconds": 0.4343951999908313,
+    "expected": 0
+  },
+  {
+    "label": "c99_probe-c90-build",
+    "exit": 1,
+    "seconds": 0.08704809995833784,
+    "expected": "failure"
+  },
+  {
+    "label": "c99_probe-c99-build",
+    "exit": 0,
+    "seconds": 0.2352389000589028,
+    "expected": 0
+  },
+  {
+    "label": "c99_probe-c99",
+    "exit": 0,
+    "seconds": 0.7747711999109015,
+    "expected": 0
+  },
+  {
+    "label": "assert_probe-c99-build",
+    "exit": 1,
+    "seconds": 0.08941439993213862,
+    "expected": "failure"
+  },
+  {
+    "label": "assert_probe-c11-build",
+    "exit": 0,
+    "seconds": 0.23558069998398423,
+    "expected": 0
+  },
+  {
+    "label": "assert_probe-c11",
+    "exit": 0,
+    "seconds": 0.7031591000268236,
+    "expected": 0
+  },
+  {
+    "label": "binary_probe-c17-build",
+    "exit": 1,
+    "seconds": 0.08662909991107881,
+    "expected": "failure"
+  },
+  {
+    "label": "binary_probe-c23-build",
+    "exit": 0,
+    "seconds": 0.2330803000368178,
+    "expected": 0
+  },
+  {
+    "label": "binary_probe-c23",
+    "exit": 0,
+    "seconds": 1.2403978999936953,
+    "expected": 0
+  },
+  {
+    "label": "auto_probe-c17-build",
+    "exit": 1,
+    "seconds": 0.088612399995327,
+    "expected": "failure"
+  },
+  {
+    "label": "auto_probe-c23-build",
+    "exit": 0,
+    "seconds": 0.23531240003649145,
+    "expected": 0
+  },
+  {
+    "label": "auto_probe-c23",
+    "exit": 0,
+    "seconds": 0.5248740999959409,
+    "expected": 0
+  },
+  {
+    "label": "binary-c17-extension-build",
+    "exit": 0,
+    "seconds": 0.24020320002455264,
+    "expected": 0
+  },
+  {
+    "label": "manual-i",
+    "exit": 0,
+    "seconds": 0.11510789999738336,
+    "expected": 0
+  },
+  {
+    "label": "manual-no_lines.i",
+    "exit": 0,
+    "seconds": 0.0955874000210315,
+    "expected": 0
+  },
+  {
+    "label": "manual-s",
+    "exit": 0,
+    "seconds": 0.11810790002346039,
+    "expected": 0
+  },
+  {
+    "label": "manual-object-main",
+    "exit": 0,
+    "seconds": 0.15031529997941107,
+    "expected": 0
+  },
+  {
+    "label": "manual-object-device",
+    "exit": 0,
+    "seconds": 0.1174170000012964,
+    "expected": 0
+  },
+  {
+    "label": "manual-object-timer",
+    "exit": 0,
+    "seconds": 0.8186837999382988,
+    "expected": 0
+  },
+  {
+    "label": "manual-object-types",
+    "exit": 0,
+    "seconds": 0.11814689997117966,
+    "expected": 0
+  },
+  {
+    "label": "manual-object-arrays",
+    "exit": 0,
+    "seconds": 0.11032910004723817,
+    "expected": 0
+  },
+  {
+    "label": "manual-link",
+    "exit": 0,
+    "seconds": 0.14914480003062636,
+    "expected": 0
+  },
+  {
+    "label": "pilot-O0",
+    "exit": 0,
+    "seconds": 0.6381866000592709,
+    "expected": 0
+  },
+  {
+    "label": "pilot-O2",
+    "exit": 0,
+    "seconds": 0.8661722999531776,
+    "expected": 0
+  },
+  {
+    "label": "make-all-final",
+    "exit": 0,
+    "seconds": 3.9763522999128327,
+    "expected": 0
+  },
+  {
+    "label": "workload-O0-1",
+    "exit": 0,
+    "seconds": 16.65878249995876,
+    "expected": 0
+  },
+  {
+    "label": "calibration-long-O0",
+    "exit": 0,
+    "seconds": 10.328931499971077,
+    "expected": 0
+  },
+  {
+    "label": "calibration-long-O2",
+    "exit": 0,
+    "seconds": 18.755055799963884,
+    "expected": 0
+  },
+  {
+    "label": "make-all-final",
+    "exit": 0,
+    "seconds": 3.911305299960077,
+    "expected": 0
+  },
+  {
+    "label": "workload-O0-1",
+    "exit": 0,
+    "seconds": 12.872198499972,
+    "expected": 0
+  },
+  {
+    "label": "workload-O0-2",
+    "exit": 0,
+    "seconds": 12.166860800003633,
+    "expected": 0
+  },
+  {
+    "label": "workload-O0-3",
+    "exit": 0,
+    "seconds": 12.239208600018173,
+    "expected": 0
+  },
+  {
+    "label": "workload-O2-1",
+    "exit": 0,
+    "seconds": 11.84286480001174,
+    "expected": 0
+  },
+  {
+    "label": "workload-O2-2",
+    "exit": 0,
+    "seconds": 11.012459399993531,
+    "expected": 0
+  },
+  {
+    "label": "workload-O2-3",
+    "exit": 0,
+    "seconds": 11.04992390004918,
+    "expected": 0
+  },
+  {
+    "label": "argument-abc",
+    "exit": 1,
+    "seconds": 0.014883199939504266,
+    "expected": 1
+  },
+  {
+    "label": "argument-_1",
+    "exit": 1,
+    "seconds": 0.013140499941073358,
+    "expected": 1
+  },
+  {
+    "label": "argument-99999",
+    "exit": 1,
+    "seconds": 0.01343509997241199,
+    "expected": 1
+  },
+  {
+    "label": "argument-__oops",
+    "exit": 1,
+    "seconds": 0.012905400013551116,
+    "expected": 1
+  },
+  {
+    "label": "make-nochange",
+    "exit": 0,
+    "seconds": 0.16729309991933405,
+    "expected": 0
+  },
+  {
+    "label": "make-incremental",
+    "exit": 0,
+    "seconds": 0.5424359999597073,
+    "expected": 0
+  },
+  {
+    "label": "cmake-configure-debug",
+    "exit": 0,
+    "seconds": 5.891180699924007,
+    "expected": 0
+  },
+  {
+    "label": "cmake-build-debug",
+    "exit": 0,
+    "seconds": 2.817852000007406,
+    "expected": 0
+  },
+  {
+    "label": "cmake-run-debug",
+    "exit": 0,
+    "seconds": 0.687516100006178,
+    "expected": 0
+  },
+  {
+    "label": "cmake-configure-release",
+    "exit": 0,
+    "seconds": 1.6384745999239385,
+    "expected": 0
+  },
+  {
+    "label": "cmake-build-release",
+    "exit": 0,
+    "seconds": 3.0916340000694618,
+    "expected": 0
+  },
+  {
+    "label": "cmake-run-release",
+    "exit": 0,
+    "seconds": 0.8346535000018775,
+    "expected": 0
+  },
+  {
+    "label": "manual-short-run",
+    "exit": 0,
+    "seconds": 0.741647099959664,
+    "expected": 0
+  },
+  {
+    "label": "make-short-run",
+    "exit": 0,
+    "seconds": 0.5686624000081792,
+    "expected": 0
+  },
+  {
+    "label": "version-gcc",
+    "exit": 0,
+    "seconds": 0.016991799930110574,
+    "expected": 0
+  },
+  {
+    "label": "version-make",
+    "exit": 0,
+    "seconds": 0.02475300000514835,
+    "expected": 0
+  },
+  {
+    "label": "version-cmake",
+    "exit": 0,
+    "seconds": 0.04542800004128367,
+    "expected": 0
+  },
+  {
+    "label": "make-clean-check",
+    "exit": 0,
+    "seconds": 0.19376279995776713,
+    "expected": 0
+  },
+  {
+    "label": "make-clean-record",
+    "exit": 0,
+    "seconds": 0.029528599930927157,
+    "expected": 0
+  },
+  {
+    "label": "lab01-make-dry-run",
+    "exit": 0,
+    "seconds": 0.03571730002295226,
+    "expected": 0
+  },
+  {
+    "label": "manual-i",
+    "exit": 0,
+    "seconds": 0.08106140000745654,
+    "expected": 0
+  },
+  {
+    "label": "manual-no_lines.i",
+    "exit": 0,
+    "seconds": 0.08184770005755126,
+    "expected": 0
+  },
+  {
+    "label": "manual-s",
+    "exit": 0,
+    "seconds": 0.10511650005355477,
+    "expected": 0
+  },
+  {
+    "label": "manual-object-main",
+    "exit": 0,
+    "seconds": 0.14176449994556606,
+    "expected": 0
+  },
+  {
+    "label": "manual-object-device",
+    "exit": 0,
+    "seconds": 0.11243599990848452,
+    "expected": 0
+  },
+  {
+    "label": "manual-object-timer",
+    "exit": 0,
+    "seconds": 0.7443753000115976,
+    "expected": 0
+  },
+  {
+    "label": "manual-object-types",
+    "exit": 0,
+    "seconds": 0.104642300051637,
+    "expected": 0
+  },
+  {
+    "label": "manual-object-arrays",
+    "exit": 0,
+    "seconds": 0.10540390003006905,
+    "expected": 0
+  },
+  {
+    "label": "manual-link",
+    "exit": 0,
+    "seconds": 0.1538694000337273,
+    "expected": 0
+  }
+]

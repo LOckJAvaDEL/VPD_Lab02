@@ -1,0 +1,116 @@
+[
+  {
+    "number": 1,
+    "requirement": "Makefile ЛР1 и перенаправление stdout",
+    "status": "complete",
+    "materials": "lab01/Makefile; lab01/laba1_all.txt; lab01/all.txt; lab01/errors.txt"
+  },
+  {
+    "number": 2,
+    "requirement": "Размеры, диапазоны, 304, степени двойки",
+    "status": "complete",
+    "materials": "types.c; evidence/types.txt"
+  },
+  {
+    "number": 3,
+    "requirement": "Неинициализированные массивы и исправление",
+    "status": "complete",
+    "materials": "experiments/arrays_uninitialized.c; arrays.c; evidence/arrays_uninitialized-O0.txt; evidence/arrays_uninitialized-O2.txt"
+  },
+  {
+    "number": 4,
+    "requirement": "ASCII в четырёх типах и sizeof",
+    "status": "complete",
+    "materials": "ascii_arrays.c; experiments/wrong_string.c; evidence/ascii_arrays.txt"
+  },
+  {
+    "number": 5,
+    "requirement": "printf, scanf, управляющие последовательности",
+    "status": "complete",
+    "materials": "io_demo.c; evidence/io-valid.txt; evidence/io-invalid-int.txt"
+  },
+  {
+    "number": 6,
+    "requirement": "Токены a+++b, b---a и UB",
+    "status": "complete",
+    "materials": "operators.c; experiments/unsequenced.c; evidence/operators.txt"
+  },
+  {
+    "number": 7,
+    "requirement": "Битовый регистр и двоичный вывод",
+    "status": "complete",
+    "materials": "device.c; device.h; evidence/workload-O0-1.txt"
+  },
+  {
+    "number": 8,
+    "requirement": "enum, switch, три цикла, progress bar",
+    "status": "complete",
+    "materials": "main.c; evidence/progress-live.txt; evidence/progress-frames.txt"
+  },
+  {
+    "number": 9,
+    "requirement": "8–15 секунд, без sleep, минимум 100000 значений",
+    "status": "complete",
+    "materials": "workload_config.h; evidence/timings.json; evidence/calibration.json"
+  },
+  {
+    "number": 10,
+    "requirement": "Три таймера одного участка",
+    "status": "complete",
+    "materials": "timer.c; timer.h; evidence/timings.json; evidence/clock-probe.txt"
+  },
+  {
+    "number": 11,
+    "requirement": "Сравнение -O0 и -O2",
+    "status": "complete",
+    "materials": "Makefile; evidence/timings.json"
+  },
+  {
+    "number": 12,
+    "requirement": "Многофайловость, global, static, extern",
+    "status": "complete",
+    "materials": "main.c; device.c; device.h; timer.c; timer.h; evidence/internal-access-build.txt"
+  },
+  {
+    "number": 13,
+    "requirement": "auto в C17/C23",
+    "status": "complete",
+    "materials": "experiments/auto_probe.c; evidence/auto_probe-c17-build.txt; evidence/auto_probe-c23.txt"
+  },
+  {
+    "number": 14,
+    "requirement": "const, define, макросы, DEBUG",
+    "status": "complete",
+    "materials": "macros.c; evidence/macros.txt; evidence/macros-debug.txt; experiments/macro_side_effect.c"
+  },
+  {
+    "number": 15,
+    "requirement": "Пять стандартов, четыре различающихся возможности",
+    "status": "complete",
+    "materials": "standard_probe.c; experiments/*_probe.c; evidence/standards.json"
+  },
+  {
+    "number": 16,
+    "requirement": "Ручные .i, .s, .o и линковка",
+    "status": "complete",
+    "materials": "evidence/manual-*.txt; evidence/main-i-excerpt.txt; evidence/main-s-excerpt.txt"
+  },
+  {
+    "number": 17,
+    "requirement": "Makefile C-проекта и автоматические переменные",
+    "status": "complete",
+    "materials": "Makefile; evidence/make-all-final.txt; evidence/make-incremental.txt"
+  },
+  {
+    "number": 18,
+    "requirement": "CMake и out-of-source build",
+    "status": "complete",
+    "materials": "CMakeLists.txt; evidence/cmake-configure-debug.txt; evidence/cmake-build-release.txt"
+  },
+  {
+    "number": 19,
+    "requirement": "foreach: C и C++",
+    "status": "complete",
+    "materials": "foreach.c; foreach.cpp; evidence/foreach_c.txt; evidence/foreach_cpp.txt"
+  }
+]

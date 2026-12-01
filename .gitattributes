@@ -1,0 +1,2 @@
+# Keep the captured progress stream byte-for-byte, including carriage returns.
+evidence/progress-live.txt -text -diff

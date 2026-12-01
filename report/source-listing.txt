@@ -1,0 +1,636 @@
+
+===== types.c =====
+#include <limits.h>
+#include <stdint.h>
+#include <stdio.h>
+#include "demos.h"
+
+void types_demo(void) {
+    /* sizeof returns a size in C bytes; %zu prints its size_t result. */
+    printf("=== Type sizes (bytes) ===\n");
+    printf("sizeof(char)               = %zu\n", sizeof(char));
+    printf("sizeof(signed char)        = %zu\n", sizeof(signed char));
+    printf("sizeof(unsigned char)      = %zu\n", sizeof(unsigned char));
+    printf("sizeof(short)              = %zu\n", sizeof(short));
+    printf("sizeof(unsigned short)     = %zu\n", sizeof(unsigned short));
+    printf("sizeof(int)                = %zu\n", sizeof(int));
+    printf("sizeof(unsigned int)       = %zu\n", sizeof(unsigned int));
+    printf("sizeof(long)               = %zu\n", sizeof(long));
+    printf("sizeof(unsigned long)      = %zu\n", sizeof(unsigned long));
+    printf("sizeof(long long)          = %zu\n", sizeof(long long));
+    printf("sizeof(unsigned long long) = %zu\n", sizeof(unsigned long long));
+    printf("sizeof(float)              = %zu\n", sizeof(float));
+    printf("sizeof(double)             = %zu\n", sizeof(double));
+    printf("sizeof(long double)        = %zu\n", sizeof(long double));
+    printf("sizeof(void *)             = %zu\n", sizeof(void *));
+    printf("sizeof(uint8_t)            = %zu\n", sizeof(uint8_t));
+    printf("sizeof(uint16_t)           = %zu\n", sizeof(uint16_t));
+    printf("sizeof(uint32_t)           = %zu\n", sizeof(uint32_t));
+    printf("sizeof(uint64_t)           = %zu\n", sizeof(uint64_t));
+    printf("CHAR_BIT = %d bits per byte\n", CHAR_BIT);
+
+    /* These limits come from the compiler's standard headers. */
+    printf("\n=== Integer limits ===\n");
+    printf("INT_MIN = %d\n", INT_MIN);
+    printf("INT_MAX = %d\n", INT_MAX);
+    printf("UINT_MAX = %u\n", UINT_MAX);
+    printf("UINT8_MAX = %u\n", (unsigned int)UINT8_MAX);
+    printf("UINT32_MAX = %llu\n", (unsigned long long)UINT32_MAX);
+    printf("UINT64_MAX = %llu\n", (unsigned long long)UINT64_MAX);
+
+    /* Different source spellings can describe the same integer value. */
+    int decimal = 304;
+    int octal = 0460;
+    int hexadecimal = 0x130;
+    printf("\n=== One value, different bases ===\n");
+    printf("dec=%d oct=%o hex=%X\n", decimal, (unsigned int)decimal,
+           (unsigned int)decimal);
+    printf("304 == 0460: %d\n", decimal == octal);
+    printf("304 == 0x130: %d\n", decimal == hexadecimal);
+
+    /* Every next power is twice the previous one. No floating-point pow. */
+    printf("\n=== Powers of two ===\n");
+    uint64_t power = 1;
+    for (unsigned int exponent = 0; exponent <= 20; ++exponent) {
+        printf("2^%2u = %llu\n", exponent, (unsigned long long)power);
+        power *= 2;
+    }
+    printf("2^32 = %llu\n", (unsigned long long)(UINT64_C(1) << 32));
+    printf("2^48 = %llu\n", (unsigned long long)(UINT64_C(1) << 48));
+    printf("2^64 = 18446744073709551616 (decimal notation; not a uint64_t value)\n");
+    printf("uint64_t stops at 2^64 - 1 = %llu\n",
+           (unsigned long long)UINT64_MAX);
+
+    printf("\n=== Storage units on this machine ===\n");
+    printf("1 byte = %d bits\n", CHAR_BIT);
+    printf("1 KiB = 1024 bytes\n");
+    printf("1 MiB = 1024 KiB = %llu bytes\n", 1024ULL * 1024ULL);
+    printf("1 GiB = 1024 MiB = %llu bytes\n", 1024ULL * 1024ULL * 1024ULL);
+    printf("Decimal units: 1 kB = 1000 bytes, 1 MB = 1000000 bytes\n");
+}
+
+#ifndef LAB2_NO_STANDALONE
+int main(void) {
+    types_demo();
+    return 0;
+}
+#endif
+
+===== arrays.c =====
+#include <stdio.h>
+#include "demos.h"
+
+static void print_arrays(const char *chars, const int *integers,
+                         const double *reals) {
+    puts("char codes (10 per row):");
+    for (size_t i = 0; i < 304; ++i) {
+        printf("%3u%c", (unsigned int)(unsigned char)chars[i],
+               (i + 1) % 10 == 0 || i == 303 ? '\n' : ' ');
+    }
+    puts("integers:");
+    for (size_t i = 0; i < 25; ++i) {
+        printf("[%2zu] %d\n", i, integers[i]);
+    }
+    puts("reals:");
+    for (size_t i = 0; i < 25; ++i) {
+        printf("[%2zu] %.2f\n", i, reals[i]);
+    }
+}
+
+void arrays_demo(void) {
+    char chars[304] = {0};
+    int integers[25] = {0};
+    double reals[25] = {0};
+    puts("\n=== Initialized arrays ===");
+    printf("char: total=%zu element=%zu count=%zu\n", sizeof(chars),
+           sizeof(chars[0]), sizeof(chars) / sizeof(chars[0]));
+    printf("int: total=%zu element=%zu count=%zu\n", sizeof(integers),
+           sizeof(integers[0]), sizeof(integers) / sizeof(integers[0]));
+    printf("double: total=%zu element=%zu count=%zu\n", sizeof(reals),
+           sizeof(reals[0]), sizeof(reals) / sizeof(reals[0]));
+    puts("After explicit zero initialization:");
+    print_arrays(chars, integers, reals);
+    for (size_t i = 0; i < sizeof(chars) / sizeof(chars[0]); ++i) {
+        chars[i] = (char)('A' + i % 26);
+    }
+    for (size_t i = 0; i < 25; ++i) {
+        integers[i] = (int)(i + 1) * 10;
+        reals[i] = (double)(i + 1) / 2.0;
+    }
+    puts("After filling with letters, tens and halves:");
+    print_arrays(chars, integers, reals);
+    puts("char values (10 per row):");
+    for (size_t i = 0; i < 304; ++i) {
+        printf("%c%c", chars[i], (i + 1) % 10 == 0 || i == 303 ? '\n' : ' ');
+    }
+}
+
+#ifndef LAB2_NO_STANDALONE
+int main(void) {
+    arrays_demo();
+    return 0;
+}
+#endif
+
+===== ascii_arrays.c =====
+#include <stdio.h>
+
+int main(void) {
+    char a[] = {'M', 'A', 'I', '3', '0', '4', '\0'};
+    short b[] = {'M', 'A', 'I', '3', '0', '4', '\0'};
+    int c[] = {'M', 'A', 'I', '3', '0', '4', '\0'};
+    unsigned long long d[] = {'M', 'A', 'I', '3', '0', '4', '\0'};
+    for (size_t i = 0; i < 6; ++i) { printf("%c", a[i]); }
+    putchar('\n');
+    for (size_t i = 0; i < 6; ++i) { printf("%c", (int)b[i]); }
+    putchar('\n');
+    for (size_t i = 0; i < 6; ++i) { printf("%c", c[i]); }
+    putchar('\n');
+    for (size_t i = 0; i < 6; ++i) { printf("%c", (int)d[i]); }
+    putchar('\n');
+    printf("with terminator: char=%zu short=%zu int=%zu ull=%zu\n",
+           sizeof(a), sizeof(b), sizeof(c), sizeof(d));
+    printf("six data elements only: char=%zu short=%zu int=%zu ull=%zu\n",
+           6 * sizeof(a[0]), 6 * sizeof(b[0]), 6 * sizeof(c[0]), 6 * sizeof(d[0]));
+    printf("char array as %%s: %s\n", a);
+    puts("Other element types are not C strings; see separate unsafe experiment.");
+    /* A pointer to the entire array differs from a pointer to its first element. */
+    int (*whole)[7] = &c;
+    int *first = c;
+    printf("first=%p whole=%p; next-element=%p next-array=%p\n",
+           (void *)first, (void *)whole, (void *)(first + 1), (void *)(whole + 1));
+    const unsigned char *bytes = (const unsigned char *)c;
+    printf("object bytes of first int:");
+    for (size_t i = 0; i < sizeof(c[0]); ++i) { printf(" %02X", (unsigned int)bytes[i]); }
+    putchar('\n');
+    return 0;
+}
+
+===== io_demo.c =====
+#include <stdio.h>
+
+int main(void) {
+    int number = 0;
+    unsigned int unsigned_number = 0;
+    double real = 0.0;
+    printf("304: dec=%d oct=%o hex=%X\n", 304, 304u, 304u);
+    printf("local address=%p\n", (void *)&number);
+    printf("AAA\tBBB\n");
+    printf("first\rSECOND\n");
+    const char with_zero[] = "one\0two\n";
+    printf("%s", with_zero);
+    puts(" <- string output stopped at NUL");
+    printf("quote: \"C\" and slash: \\\n");
+    printf("vertical:\vEND\n");
+    printf("single quote: \' bell:\aEND\n");
+    printf("Enter int, unsigned int, double (example: -10 20 3.5):\n");
+    if (scanf("%d", &number) != 1) {
+        fprintf(stderr, "Invalid integer input\n");
+        return 1;
+    }
+    if (scanf("%u", &unsigned_number) != 1) {
+        fprintf(stderr, "Invalid unsigned input\n");
+        return 1;
+    }
+    /* scanf uses %lf for double, while printf uses %f. */
+    if (scanf("%lf", &real) != 1) {
+        fprintf(stderr, "Invalid double input\n");
+        return 1;
+    }
+    printf("Read: int=%d unsigned=%u double=%.3f\n", number, unsigned_number, real);
+    return 0;
+}
+
+===== operators.c =====
+#include <stdio.h>
+
+int main(void) {
+    int a = 5;
+    int b = 3;
+    int result = a+++b; /* Tokens: a, ++, +, b. */
+    printf("a+++b = %d; a=%d b=%d\n", result, a, b);
+    a = 5;
+    b = 8;
+    result = b---a; /* Tokens: b, --, -, a. */
+    printf("b---a = %d; a=%d b=%d\n", result, a, b);
+    printf("2 + 3 * 4 = %d\n", 2 + 3 * 4);
+    printf("(2 + 3) * 4 = %d\n", (2 + 3) * 4);
+    printf("1 << (2 + 1) = %u\n", 1u << (2 + 1));
+    printf("(1 << 2) + 1 = %u\n", (1u << 2) + 1);
+    printf("3 < 5 = %d; 3 == 5 = %d\n", 3 < 5, 3 == 5);
+    printf("6 & 3 = %u; 6 ^ 3 = %u\n", 6u & 3u, 6u ^ 3u);
+    printf("(3 < 5) && (5 != 0) = %d\n", (3 < 5) && (5 != 0));
+    printf("(3 == 5) || (5 != 0) = %d\n", (3 == 5) || (5 != 0));
+    puts("a = b++ + ++b has unsequenced modifications: undefined behavior.");
+    return 0;
+}
+
+===== main.c =====
+#include <errno.h>
+#include <inttypes.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "device.h"
+#include "demos.h"
+#include "timer.h"
+#include "workload_config.h"
+
+enum LabStage { STAGE_FOR, STAGE_WHILE, STAGE_DO_WHILE, STAGE_DONE };
+enum LabFlag {
+    FLAG_TYPES = 1u << 0, FLAG_ARRAYS = 1u << 1, FLAG_BITS = 1u << 2,
+    FLAG_FOR = 1u << 3, FLAG_WHILE = 1u << 4, FLAG_DO = 1u << 5
+};
+
+static void print_progress(const char *stage, uint64_t done, uint64_t total) {
+    unsigned percent = (unsigned)(done * 100 / total);
+    unsigned filled = percent * 30 / 100;
+    printf("\r%-12s [", stage);
+    for (unsigned i = 0; i < 30; ++i) { putchar(i < filled ? '#' : '-'); }
+    printf("] %3u%% (%" PRIu64 "/%" PRIu64 ")", percent, done, total);
+    fflush(stdout);
+}
+
+static void update_progress(const char *stage, uint64_t done, uint64_t total,
+                            uint64_t step) {
+    if (done % step == 0 || done == total) { print_progress(stage, done, total); }
+}
+
+int main(int argc, char *argv[]) {
+    uint64_t iterations = DEFAULT_ITERATIONS;
+    if (argc == 3 && strcmp(argv[1], "--iterations") == 0) {
+        char *end = NULL;
+        errno = 0;
+        unsigned long long parsed = strtoull(argv[2], &end, 10);
+        if (errno || argv[2][0] == '-' || end == argv[2] || *end != '\0' ||
+            parsed < 100000 || parsed > 1000000000ULL) {
+            fprintf(stderr, "Iterations must be an integer from 100000 to 1000000000\n");
+            return 1;
+        }
+        iterations = (uint64_t)parsed;
+    } else if (argc != 1) {
+        fprintf(stderr, "Usage: %s [--iterations COUNT]\n", argv[0]);
+        return 1;
+    }
+    unsigned completed = 0;
+    puts("VPD Lab02 | Korzhov Daniil Kirillovich | group 103 | number 10");
+    types_demo();
+    completed |= FLAG_TYPES;
+    arrays_demo();
+    completed |= FLAG_ARRAYS;
+    bits_demo();
+    completed |= FLAG_BITS;
+    auto int local_value = 304;
+    register int historical_hint = 10;
+    printf("auto int=%d register int=%d\n", local_value, historical_hint);
+
+    enum LabStage stage = STAGE_FOR;
+    uint64_t checksums[3] = {0};
+    uint64_t step = iterations / 100;
+    printf("\nWorkload: %" PRIu64 " values per stage; no sleep\n", iterations);
+    LabTimer timer;
+    timer_start(&timer);
+    while (stage != STAGE_DONE) {
+        uint64_t state = UINT64_C(3040);
+        uint64_t i = 0;
+        switch (stage) {
+            case STAGE_FOR:
+                print_progress("for", 0, iterations);
+                for (i = 0; i < iterations; ++i) {
+                    state = device_process(state, i);
+                    update_progress("for", i + 1, iterations, step);
+                }
+                checksums[0] = state;
+                completed |= FLAG_FOR;
+                stage = STAGE_WHILE;
+                break;
+            case STAGE_WHILE:
+                print_progress("while", 0, iterations);
+                while (i < iterations) {
+                    state = device_process(state, i);
+                    ++i;
+                    update_progress("while", i, iterations, step);
+                }
+                checksums[1] = state;
+                completed |= FLAG_WHILE;
+                stage = STAGE_DO_WHILE;
+                break;
+            case STAGE_DO_WHILE:
+                print_progress("do-while", 0, iterations);
+                do {
+                    state = device_process(state, i);
+                    ++i;
+                    update_progress("do-while", i, iterations, step);
+                } while (i < iterations);
+                checksums[2] = state;
+                completed |= FLAG_DO;
+                stage = STAGE_DONE;
+                break;
+            case STAGE_DONE:
+                break;
+        }
+        device_tick();
+        putchar('\n');
+    }
+    LabElapsed elapsed = timer_stop(&timer);
+    printf("checksum for=%" PRIu64 " while=%" PRIu64 " do=%" PRIu64 "\n",
+           checksums[0], checksums[1], checksums[2]);
+    if (checksums[0] != checksums[1] || checksums[0] != checksums[2]) { return 2; }
+    printf("time/difftime: %.0f s\nclock/CLOCKS_PER_SEC: %.6f s\nhigh-resolution: %.6f s\n",
+           elapsed.wall_seconds, elapsed.clock_seconds, elapsed.highres_seconds);
+    printf("CLOCKS_PER_SEC=%ld (conversion factor, not CPU frequency)\n", (long)CLOCKS_PER_SEC);
+    printf("global_runs=%lu internal=%lu local_static_calls=%lu\n", global_runs,
+           device_internal_calls(), device_local_calls());
+    const unsigned required = FLAG_TYPES | FLAG_ARRAYS | FLAG_BITS | FLAG_FOR | FLAG_WHILE | FLAG_DO;
+    printf("completed=0x%02X binary=", completed);
+    print_binary8((uint8_t)completed);
+    printf(" all_required=%s\n", (completed & required) == required ? "YES" : "NO");
+    return (completed & required) == required ? 0 : 3;
+}
+
+===== device.h =====
+#ifndef DEVICE_H
+#define DEVICE_H
+
+#include <stdint.h>
+
+enum RegisterBit {
+    REG_POWER = 1u << 0,
+    REG_READY = 1u << 1,
+    REG_ERROR = 1u << 2,
+    REG_TX = 1u << 3,
+    REG_RX = 1u << 4
+};
+
+extern unsigned long global_runs;
+void device_tick(void);
+unsigned long device_internal_calls(void);
+unsigned long device_local_calls(void);
+uint64_t device_process(uint64_t state, uint64_t index);
+void print_binary8(uint8_t value);
+
+#endif
+
+===== device.c =====
+#include <stdio.h>
+#include "device.h"
+#include "demos.h"
+
+unsigned long global_runs = 0;
+static unsigned long internal = 0; /* Internal linkage: only this source file. */
+
+/* Returning calls makes the persistent local state observable. */
+static unsigned long count_call(int increment) {
+    static unsigned long calls = 0;
+    if (increment) { ++calls; }
+    return calls;
+}
+
+void device_tick(void) {
+    ++global_runs;
+    ++internal;
+    (void)count_call(1);
+}
+
+unsigned long device_internal_calls(void) { return internal; }
+unsigned long device_local_calls(void) { return count_call(0); }
+
+uint64_t device_process(uint64_t state, uint64_t index) {
+    /* Unsigned arithmetic wraps modulo 2^64. Variable division is real work. */
+    for (unsigned round = 0; round < 8; ++round) {
+        state ^= (state << 13) ^ (state >> 7) ^ index;
+        state = state * UINT64_C(6364136223846793005) + UINT64_C(1442695040888963407);
+        state ^= state / ((state & UINT64_C(65535)) + 1);
+    }
+    return state;
+}
+
+void print_binary8(uint8_t value) {
+    for (int bit = 7; bit >= 0; --bit) {
+        putchar((value & (1u << bit)) ? '1' : '0');
+    }
+}
+
+static void show_register(const char *action, uint8_t reg) {
+    printf("%-18s dec=%3u hex=0x%02X bin=", action, (unsigned)reg, (unsigned)reg);
+    print_binary8(reg);
+    putchar('\n');
+}
+
+void bits_demo(void) {
+    uint8_t reg = 0;
+    puts("\n=== Device register ===");
+    show_register("initial", reg);
+    reg |= REG_POWER | REG_READY;
+    show_register("set POWER READY", reg);
+    reg |= REG_ERROR;
+    show_register("set ERROR", reg);
+    reg &= (uint8_t)~REG_ERROR;
+    show_register("clear ERROR", reg);
+    reg ^= REG_TX;
+    show_register("toggle TX", reg);
+    reg ^= REG_TX;
+    show_register("toggle TX again", reg);
+    unsigned n = 4;
+    reg |= (uint8_t)(1u << n);
+    show_register("set bit 4", reg);
+    printf("POWER=%d ERROR=%d RX=%d\n", (reg & REG_POWER) != 0,
+           (reg & REG_ERROR) != 0, (reg & REG_RX) != 0);
+}
+
+===== timer.h =====
+#ifndef TIMER_H
+#define TIMER_H
+
+#include <time.h>
+
+typedef struct {
+    time_t wall;
+    clock_t ticks;
+    double highres;
+} LabTimer;
+
+typedef struct {
+    double wall_seconds;
+    double clock_seconds;
+    double highres_seconds;
+} LabElapsed;
+
+double highres_seconds(void);
+void timer_start(LabTimer *timer);
+LabElapsed timer_stop(const LabTimer *timer);
+
+#endif
+
+===== timer.c =====
+#include "timer.h"
+#ifdef _WIN32
+#include <windows.h>
+#else
+#include <sys/time.h>
+#endif
+
+double highres_seconds(void) {
+#ifdef _WIN32
+    LARGE_INTEGER counter;
+    LARGE_INTEGER frequency;
+    QueryPerformanceFrequency(&frequency);
+    QueryPerformanceCounter(&counter);
+    return (double)counter.QuadPart / (double)frequency.QuadPart;
+#else
+    struct timeval now;
+    gettimeofday(&now, NULL);
+    return (double)now.tv_sec + (double)now.tv_usec / 1000000.0;
+#endif
+}
+
+void timer_start(LabTimer *timer) {
+    timer->wall = time(NULL);
+    timer->ticks = clock();
+    timer->highres = highres_seconds();
+}
+
+LabElapsed timer_stop(const LabTimer *timer) {
+    LabElapsed elapsed;
+    double high_end = highres_seconds();
+    clock_t ticks_end = clock();
+    time_t wall_end = time(NULL);
+    elapsed.wall_seconds = difftime(wall_end, timer->wall);
+    elapsed.clock_seconds = (double)(ticks_end - timer->ticks) / CLOCKS_PER_SEC;
+    elapsed.highres_seconds = high_end - timer->highres;
+    return elapsed;
+}
+
+===== macros.c =====
+#include <stdio.h>
+#include <stddef.h>
+
+#define BUFFER_SIZE 304
+#define BAD_SQUARE(x) x * x
+#define GOOD_SQUARE(x) ((x) * (x))
+#define STRINGIFY(x) #x
+#define CONCAT(a, b) a##b
+#ifdef DEBUG
+#define DEBUG_LOG(msg) fprintf(stderr, "DEBUG: %s\n", msg)
+#else
+#define DEBUG_LOG(msg) ((void)0)
+#endif
+
+static int square(int x) { return x * x; }
+
+int main(void) {
+    const size_t buffer_size = 304;
+    int CONCAT(student_, number) = 10;
+    printf("macro=%d const object=%zu\n", BUFFER_SIZE, buffer_size);
+    printf("BAD_SQUARE(2 + 3)=%d\n", BAD_SQUARE(2 + 3));
+    printf("GOOD_SQUARE(2 + 3)=%d\n", GOOD_SQUARE(2 + 3));
+    printf("STRINGIFY: %s\n", STRINGIFY(304 * 10));
+    printf("CONCAT produced student_number=%d\n", student_number);
+    int i = 3;
+    int result = square(i++);
+    printf("function square(i++): result=%d i=%d\n", result, i);
+    puts("GOOD_SQUARE(i++) expands to two unsequenced increments: UB; isolated separately.");
+    DEBUG_LOG("conditional compilation is enabled");
+    return 0;
+}
+
+===== standard_probe.c =====
+#include <stdio.h>
+
+int main(void) {
+#ifdef __STDC_VERSION__
+    printf("__STDC_VERSION__ = %ld\n", (long)__STDC_VERSION__);
+#else
+    printf("__STDC_VERSION__ is not defined\n");
+#endif
+    return 0;
+}
+
+===== foreach.c =====
+#include <stdio.h>
+
+int main(void) {
+    const int values[] = {10, 103, 304, 3040};
+    const size_t count = sizeof(values) / sizeof(values[0]);
+    for (size_t i = 0; i < count; ++i) {
+        printf("%d\n", values[i]);
+    }
+    return 0;
+}
+
+===== foreach.cpp =====
+#include <iostream>
+
+int main() {
+    const int values[] = {10, 103, 304, 3040};
+    for (const auto value : values) {
+        std::cout << value << '\n';
+    }
+    return 0;
+}
+
+===== Makefile =====
+# Windows + MinGW-w64. Invoke from Git Bash: mingw32-make run
+TOOLS ?= $(abspath ../../work/tools)
+CC := "$(TOOLS)/gcc/mingw64/bin/gcc.exe"
+CXX := "$(TOOLS)/gcc/mingw64/bin/g++.exe"
+PYTHON ?= C:/Users/Daniil/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe
+# A native Windows shell makes the build usable from Git Bash and PowerShell alike.
+SHELL := cmd.exe
+.SHELLFLAGS := /d /c
+CFLAGS := -std=c17 -Wall -Wextra -Wpedantic -g
+CPPFLAGS := -DLAB2_NO_STANDALONE
+SRC := main.c device.c timer.c types.c arrays.c
+DEBUG_OBJ := $(SRC:%.c=.build/debug/%.o)
+RELEASE_OBJ := $(SRC:%.c=.build/release/%.o)
+HEADERS := device.h timer.h demos.h workload_config.h
+.DEFAULT_GOAL := debug
+.PHONY: all debug release run run-release demos prepare clean
+
+all: debug release
+debug: .build/vpd_lab2_O0.exe
+release: .build/vpd_lab2_O2.exe
+
+prepare:
+	@if not exist ".build\debug" mkdir ".build\debug"
+	@if not exist ".build\release" mkdir ".build\release"
+
+.build/debug/%.o: %.c $(HEADERS) | prepare
+	$(CC) $(CPPFLAGS) $(CFLAGS) -O0 -c $< -o $@
+
+.build/release/%.o: %.c $(HEADERS) | prepare
+	$(CC) $(CPPFLAGS) $(CFLAGS) -O2 -c $< -o $@
+
+.build/vpd_lab2_O0.exe: $(DEBUG_OBJ)
+	$(CC) $^ -o $@
+
+.build/vpd_lab2_O2.exe: $(RELEASE_OBJ)
+	$(CC) $^ -o $@
+
+run: debug
+	".build/vpd_lab2_O0.exe" $(ARGS)
+
+run-release: release
+	".build/vpd_lab2_O2.exe" $(ARGS)
+
+demos: | prepare
+	$(CC) $(CFLAGS) types.c -o .build/types.exe
+	$(CC) $(CFLAGS) arrays.c -o .build/arrays.exe
+	$(CC) $(CFLAGS) ascii_arrays.c -o .build/ascii_arrays.exe
+	$(CC) $(CFLAGS) io_demo.c -o .build/io_demo.exe
+	$(CC) $(CFLAGS) operators.c -o .build/operators.exe
+	$(CC) $(CFLAGS) macros.c -o .build/macros.exe
+	$(CC) $(CFLAGS) foreach.c -o .build/foreach_c.exe
+	$(CXX) -std=c++17 -Wall -Wextra -Wpedantic foreach.cpp -o .build/foreach_cpp.exe
+
+clean:
+	"$(PYTHON)" tools/clean.py
+
+===== CMakeLists.txt =====
+cmake_minimum_required(VERSION 3.20)
+project(VPD_Lab2 LANGUAGES C)
+
+add_executable(vpd_lab2 main.c device.c timer.c types.c arrays.c)
+set_target_properties(vpd_lab2 PROPERTIES C_STANDARD 17 C_STANDARD_REQUIRED YES C_EXTENSIONS NO)
+target_compile_definitions(vpd_lab2 PRIVATE LAB2_NO_STANDALONE)
+target_compile_options(vpd_lab2 PRIVATE -Wall -Wextra -Wpedantic)

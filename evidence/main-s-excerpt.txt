@@ -1,0 +1,63 @@
+main:
+	pushq	%rbp
+	.seh_pushreg	%rbp
+	pushq	%rbx
+	.seh_pushreg	%rbx
+	subq	$216, %rsp
+	.seh_stackalloc	216
+	leaq	208(%rsp), %rbp
+	.seh_setframe	%rbp, 208
+	.seh_endprologue
+	movl	%ecx, 32(%rbp)
+	movq	%rdx, 40(%rbp)
+	call	__main
+	movq	$56800000, -8(%rbp)
+	cmpl	$3, 32(%rbp)
+	jne	.L11
+	movq	40(%rbp), %rax
+	addq	$8, %rax
+	movq	(%rax), %rax
+	leaq	.LC2(%rip), %rdx
+	movq	%rax, %rcx
+	call	strcmp
+	testl	%eax, %eax
+	jne	.L11
+	movq	$0, -168(%rbp)
+	movq	__imp__errno(%rip), %rax
+	call	*%rax
+	movl	$0, (%rax)
+	movq	40(%rbp), %rax
+	addq	$16, %rax
+	movq	(%rax), %rax
+	leaq	-168(%rbp), %rdx
+	movl	$10, %r8d
+	movq	%rax, %rcx
+	call	strtoull
+	movq	%rax, -40(%rbp)
+	movq	__imp__errno(%rip), %rax
+	call	*%rax
+	movl	(%rax), %eax
+	testl	%eax, %eax
+	jne	.L12
+	movq	40(%rbp), %rax
+	addq	$16, %rax
+	movq	(%rax), %rax
+	movzbl	(%rax), %eax
+	cmpb	$45, %al
+	je	.L12
+	movq	40(%rbp), %rax
+	addq	$16, %rax
+	movq	(%rax), %rdx
+	movq	-168(%rbp), %rax
+	cmpq	%rax, %rdx
+	je	.L12
+	movq	-168(%rbp), %rax
+	movzbl	(%rax), %eax
+	testb	%al, %al
+	jne	.L12
+	cmpq	$99999, -40(%rbp)
+	jbe	.L12
+	cmpq	$1000000000, -40(%rbp)
+	jbe	.L13
+.L12:
+	movl	$2

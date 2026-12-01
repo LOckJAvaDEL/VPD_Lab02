@@ -1,0 +1,5 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe -std=c11 -Wall -Wextra -Wpedantic -pedantic-errors experiments/assert_probe.c -o .build/assert_probe-c11.exe
+exit=0 elapsed=0.235581s
+--- stdout ---
+
+--- stderr ---

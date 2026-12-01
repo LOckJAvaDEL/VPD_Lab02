@@ -1,0 +1,8 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\cmake.exe --version
+exit=0 elapsed=0.045428s
+--- stdout ---
+cmake version 4.4.4
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+
+--- stderr ---

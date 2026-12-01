@@ -1,0 +1,6 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\outputs\VPD_Lab02\.build\binary_probe-c23.exe
+exit=0 elapsed=1.240398s
+--- stdout ---
+binary literal=304
+
+--- stderr ---

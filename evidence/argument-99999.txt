@@ -1,0 +1,6 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\outputs\VPD_Lab02\.build\vpd_lab2_O0.exe --iterations 99999
+exit=1 elapsed=0.013435s
+--- stdout ---
+
+--- stderr ---
+Iterations must be an integer from 100000 to 1000000000

@@ -1,0 +1,16 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\outputs\VPD_Lab02\.build\operators.exe
+exit=0 elapsed=9.810078s
+--- stdout ---
+a+++b = 8; a=6 b=3
+b---a = 3; a=5 b=7
+2 + 3 * 4 = 14
+(2 + 3) * 4 = 20
+1 << (2 + 1) = 8
+(1 << 2) + 1 = 5
+3 < 5 = 1; 3 == 5 = 0
+6 & 3 = 2; 6 ^ 3 = 5
+(3 < 5) && (5 != 0) = 1
+(3 == 5) || (5 != 0) = 1
+a = b++ + ++b has unsequenced modifications: undefined behavior.
+
+--- stderr ---

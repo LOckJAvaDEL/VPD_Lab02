@@ -1,0 +1,9 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\outputs\VPD_Lab02\.build\foreach_cpp.exe
+exit=0 elapsed=0.989599s
+--- stdout ---
+10
+103
+304
+3040
+
+--- stderr ---

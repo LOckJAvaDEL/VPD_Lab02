@@ -1,0 +1,6 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\outputs\VPD_Lab02\.build\unsequenced-O2.exe
+exit=0 elapsed=7.907722s
+--- stdout ---
+UNDEFINED BEHAVIOR observation only: a=8 b=5
+
+--- stderr ---

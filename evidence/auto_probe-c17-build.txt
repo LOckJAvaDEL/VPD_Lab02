@@ -1,0 +1,9 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe -std=c17 -Wall -Wextra -Wpedantic -pedantic-errors experiments/auto_probe.c -o .build/auto_probe-c17.exe
+exit=1 elapsed=0.088612s
+--- stdout ---
+
+--- stderr ---
+experiments/auto_probe.c: In function 'main':
+experiments/auto_probe.c:4:10: error: type defaults to 'int' in declaration of 'inferred_value' [-Wimplicit-int]
+    4 |     auto inferred_value = 304;
+      |          ^~~~~~~~~~~~~~

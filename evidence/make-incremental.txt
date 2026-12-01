@@ -1,0 +1,7 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\mingw32-make.exe debug
+exit=0 elapsed=0.542436s
+--- stdout ---
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -DLAB2_NO_STANDALONE -std=c17 -Wall -Wextra -Wpedantic -g -O0 -c device.c -o .build/debug/device.o
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" .build/debug/main.o .build/debug/device.o .build/debug/timer.o .build/debug/types.o .build/debug/arrays.o -o .build/vpd_lab2_O0.exe
+
+--- stderr ---

@@ -1,0 +1,5 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\gcc.exe -std=c17 -Wall -Wextra -Wpedantic -O0 -DLAB2_NO_STANDALONE -c main.c -o .build/manual/main.o
+exit=0 elapsed=0.141764s
+--- stdout ---
+
+--- stderr ---

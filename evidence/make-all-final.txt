@@ -1,0 +1,17 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\work\tools\gcc\mingw64\bin\mingw32-make.exe all
+exit=0 elapsed=3.911305s
+--- stdout ---
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -DLAB2_NO_STANDALONE -std=c17 -Wall -Wextra -Wpedantic -g -O0 -c main.c -o .build/debug/main.o
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -DLAB2_NO_STANDALONE -std=c17 -Wall -Wextra -Wpedantic -g -O0 -c device.c -o .build/debug/device.o
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -DLAB2_NO_STANDALONE -std=c17 -Wall -Wextra -Wpedantic -g -O0 -c timer.c -o .build/debug/timer.o
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -DLAB2_NO_STANDALONE -std=c17 -Wall -Wextra -Wpedantic -g -O0 -c types.c -o .build/debug/types.o
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -DLAB2_NO_STANDALONE -std=c17 -Wall -Wextra -Wpedantic -g -O0 -c arrays.c -o .build/debug/arrays.o
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" .build/debug/main.o .build/debug/device.o .build/debug/timer.o .build/debug/types.o .build/debug/arrays.o -o .build/vpd_lab2_O0.exe
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -DLAB2_NO_STANDALONE -std=c17 -Wall -Wextra -Wpedantic -g -O2 -c main.c -o .build/release/main.o
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -DLAB2_NO_STANDALONE -std=c17 -Wall -Wextra -Wpedantic -g -O2 -c device.c -o .build/release/device.o
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -DLAB2_NO_STANDALONE -std=c17 -Wall -Wextra -Wpedantic -g -O2 -c timer.c -o .build/release/timer.o
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -DLAB2_NO_STANDALONE -std=c17 -Wall -Wextra -Wpedantic -g -O2 -c types.c -o .build/release/types.o
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" -DLAB2_NO_STANDALONE -std=c17 -Wall -Wextra -Wpedantic -g -O2 -c arrays.c -o .build/release/arrays.o
+"C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin/gcc.exe" .build/release/main.o .build/release/device.o .build/release/timer.o .build/release/types.o .build/release/arrays.o -o .build/vpd_lab2_O2.exe
+
+--- stderr ---

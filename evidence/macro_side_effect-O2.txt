@@ -1,0 +1,6 @@
+$ C:\Users\Daniil\Documents\Codex\2026-11-05\10-10\outputs\VPD_Lab02\.build\macro_side_effect-O2.exe
+exit=0 elapsed=0.711027s
+--- stdout ---
+UNDEFINED BEHAVIOR observation only: result=12 i=5
+
+--- stderr ---
