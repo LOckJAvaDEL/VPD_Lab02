@@ -5,4 +5,11 @@ build/
 *.o
 *.obj
 *.i
-*.s
+# Assembly source lab01/asm/assembler.s must be tracked; generated .s stays in .build/.
+bin/
+obj/
+node_modules/
+dist/
+target/
+__pycache__/
+*.pyc
