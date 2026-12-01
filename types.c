@@ -1,8 +1,9 @@
 #include <limits.h>
 #include <stdint.h>
 #include <stdio.h>
+#include "demos.h"
 
-int main(void) {
+void types_demo(void) {
     /* sizeof returns a size in C bytes; %zu prints its size_t result. */
     printf("=== Type sizes (bytes) ===\n");
     printf("sizeof(char)               = %zu\n", sizeof(char));
@@ -64,5 +65,11 @@ int main(void) {
     printf("1 MiB = 1024 KiB = %llu bytes\n", 1024ULL * 1024ULL);
     printf("1 GiB = 1024 MiB = %llu bytes\n", 1024ULL * 1024ULL * 1024ULL);
     printf("Decimal units: 1 kB = 1000 bytes, 1 MB = 1000000 bytes\n");
+}
+
+#ifndef LAB2_NO_STANDALONE
+int main(void) {
+    types_demo();
     return 0;
 }
+#endif
