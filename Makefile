@@ -1,9 +1,9 @@
-# Windows + MinGW-w64. Invoke from Git Bash: mingw32-make run
+
 TOOLS ?= $(abspath ../../work/tools)
 CC := "$(TOOLS)/gcc/mingw64/bin/gcc.exe"
 CXX := "$(TOOLS)/gcc/mingw64/bin/g++.exe"
 PYTHON ?= C:/Users/Daniil/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe
-# A native Windows shell makes the build usable from Git Bash and PowerShell alike.
+
 SHELL := cmd.exe
 .SHELLFLAGS := /d /c
 CFLAGS := -std=c17 -Wall -Wextra -Wpedantic -g

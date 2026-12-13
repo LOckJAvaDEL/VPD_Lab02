@@ -11,7 +11,7 @@ enum RegisterBit {
     REG_RX = 1u << 4
 };
 
-extern unsigned long global_runs;
+extern unsigned long global_runs; //Сообщаем, что существует глобальная переменная global_runs, определённая в другом месте. Здесь новую отдельную переменную не создаём.
 void device_tick(void);
 unsigned long device_internal_calls(void);
 unsigned long device_local_calls(void);

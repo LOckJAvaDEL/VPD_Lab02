@@ -17,6 +17,6 @@ int main(void) {
     printf("6 & 3 = %u; 6 ^ 3 = %u\n", 6u & 3u, 6u ^ 3u);
     printf("(3 < 5) && (5 != 0) = %d\n", (3 < 5) && (5 != 0));
     printf("(3 == 5) || (5 != 0) = %d\n", (3 == 5) || (5 != 0));
-    puts("a = b++ + ++b has unsequenced modifications: undefined behavior.");
+    puts("a = b++ + ++b has unsequenced modifications: undefined behavior."); //уметь обьяснить эту проблему
     return 0;
 }

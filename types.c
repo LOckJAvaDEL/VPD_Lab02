@@ -1,5 +1,5 @@
 #include <limits.h>
-#include <stdint.h>
+#include <stdint.h> //всякая бурмалда тобиш макросы
 #include <stdio.h>
 #include "demos.h"
 
